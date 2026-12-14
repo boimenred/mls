@@ -67,3 +67,26 @@ Leagues save to the browser's IndexedDB. To share a league, go to **Settings →
 - **Rosters:** AI clubs sign for their weakest starting position. Club options (estimated) are exercised by the AI or by you. Young players need minutes to develop. Morale moves with playing time and results, and it affects re-signing.
 - **New pages:** Team of the Matchday, Compare players, playoff projections on Standings and the Dashboard (400 simulations of the remaining schedule), and condition, morale and form on the roster and player pages.
 - **Your own photos:** Settings → Player photos. Drop image files named after players (e.g. `Hany Mukhtar.jpg`), or use the Photo button on a player page. Photos are resized and kept only in your browser; they are not part of league files.
+
+## v3.1
+
+- **Live sim fixed:** "▶ Next match live" in the top bar sims straight to your next match and opens it live, even across the offseason. Previously it stopped at the first news item if your club wasn't in the MLS Cup final.
+- **Required tasks:** the sim won't move on until you've dealt with them, and Play takes you straight to the page:
+  - contract decisions at the end of each season (re-sign or let go)
+  - SuperDraft picks
+  - at least 18 players and 2 goalkeepers before your matches
+  - roster compliance from the Roster Compliance Date on
+- Each required task shows as a red banner with a **Let assistant do it** button. A red "N to do" chip next to Play links to it. Suggested tasks (offers, injured starters, unhappy players, thin roster) appear in a To do list on the dashboard.
+- **Momentum chart** redrawn as a smoothed wave with goal markers.
+
+## Markets (v3.2)
+
+A Kalshi-style prediction market played with fake money. Every contract is a yes/no question that pays $1 if it happens and $0 if it doesn't. The price in cents is the market's chance of it happening. You start with $1,000.
+
+- **Games:** MLS games in the next 10 days. Home / Draw / Away and Over 2.5 goals are priced after 90 minutes. Playoff games have "to advance" contracts, which include extra time and penalties.
+- **Live, in-play:** while you watch a match live, a Live market card on the match page reprices every minute from the score, the time left and red cards. Opening a ticket pauses the match.
+- **Futures:** MLS Cup and the Supporters' Shield, with small price charts.
+- **Awards:** Landon Donovan MVP and the Golden Boot, priced from 500 simulations of the rest of the season. Early numbers regress toward what's normal for each player.
+- **Portfolio:** sell any open position back at the bid before it settles. History lists every settled or sold contract with its profit or loss.
+- Yes and No prices add up to $1.01–$1.02; the extra is the spread. Contracts settle automatically when the match ends, the regular season ends (Shield and awards), or MLS Cup is decided. Your cash shows in the top bar. In God Mode you can reset the balance to $1,000.
+
